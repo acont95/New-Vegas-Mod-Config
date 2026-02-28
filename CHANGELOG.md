@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- GECKCustom.ini: Initial commit generated from GECK Extender exe 0.48.
 - nvse_stewie_tweaks.ini: Initial commit generated from version 9.8.1.
 - AguaFria.ini (bAlcoholHydrates): Change from 1 to 0.
 - AguaFria.ini (bUniqueArmors): Change from 1 to 0.
